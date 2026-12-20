@@ -1,3 +1,17 @@
+[![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/david1021427/spec-rego/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/david1021427/spec-rego/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+
+## Entry: L022-some
+
+This entry implements leaf **L022-some** (`some` declarations) for make.fun's
+[Rego in JavaScript desk round](https://make.fun/bounty/desk-spec-rego-20261218).
+
+- Implementation: `src/lang/some.js` — `some x in xs` iteration and `some x` declarations, including
+  call intercepts for builtin and user-function calls with ref-bound variables.
+- Tests: `test/L022-some.js` (22 tests). Run with `node --test test/L022-some.js`.
+- Leaf doc: `docs/leaves/L022-some.md`.
+
 # spec-rego: Rego in JavaScript, built to a design
 
 An open effort to write Rego, the policy language of the Open Policy Agent, again in plain JavaScript (ES modules for
